@@ -1,0 +1,20 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+# Links to pages of the old site
+[[redirects]]
+  from = "/home"
+  to = "/"
+[[redirects]]
+  from = "/education"
+  to = "/#education"
+[[redirects]]
+  from = "/experience"
+  to = "/#experience"
+[[redirects]]
+  from = "/projects"
+  to = "/#projects"
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
